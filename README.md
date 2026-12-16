@@ -1,7 +1,14 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=180&section=header&text=Hi%2C%20I'm%20Vikas%20Mishra&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Spring%20Boot%20%E2%80%A2%20Microservices%20%E2%80%A2%20REST%20APIs&descSize=17&descAlignY=62" width="100%" alt="Vikas Mishra Header Banner"/>
+<!-- Animated Waving Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=190&section=header&text=Hi%2C%20I'm%20Vikas%20Mishra&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Java%20Backend%20Developer%20%7C%20Spring%20Boot%20%E2%80%A2%20Microservices%20%E2%80%A2%20REST%20APIs&descSize=16&descAlignY=62" width="100%" alt="Vikas Mishra Header Banner"/>
+
+<!-- Animated Typing Intro -->
+<a href="https://github.com/vikasmishra47">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Java+Backend+Developer+(1+YOE);Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+REST+APIs;Spring+Security+(JWT+%26+RBAC)+%E2%80%A2+PostgreSQL;Open-Source+Contributor+%7C+Clean+Architecture" alt="Typing SVG" />
+</a>
+
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vikas%20Mishra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikas-mishra-3613a62a3/)
 [![Email](https://img.shields.io/badge/Email-viksamishra1504%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:viksamishra1504@gmail.com)
@@ -53,8 +60,8 @@ I'm a **Java Backend Developer** with **1 year of hands-on experience** building
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [**Credit Score Analysis Tool**](https://github.com/vikasmishra47/credit-card-score-calculator) | Multi-service credit scoring platform with API Gateway, JWT authentication, Redis caching, Kafka event notifications, scheduled score refreshes, and React dashboard. | `Java 17` `Spring Boot 3.3` `Spring Cloud Gateway` `MySQL` `Redis` `Kafka` `React` `Docker` |
-| [**LegalHelp — Advocate Management System**](https://github.com/vikasmishra47/Advocate-Management-System) | Full-stack legal practice & case management system featuring role-based JWT auth, case/client CRUD, hearing calendar, property registry & stamp duty calculator, and Jest/Supertest test suites. | `Node.js` `Express` `MongoDB` `React 18` `JWT` `Jest` `Supertest` |
+| [**Credit Score Analysis Tool**](https://github.com/vikasmishra47/credit-card-score-calculator) | Multi-service credit scoring platform with API Gateway, JWT authentication, Redis caching, Kafka event notifications, Swagger/OpenAPI docs, JUnit/Mockito CI tests, and React dashboard. | `Java 17` `Spring Boot 3.3` `Spring Cloud Gateway` `MySQL` `Redis` `Kafka` `React` `Docker` |
+| [**LegalHelp — Advocate Management System**](https://github.com/vikasmishra47/Advocate-Management-System) | Full-stack legal practice & case management system featuring role-based JWT auth, case/client CRUD, hearing calendar, property registry & stamp duty calculator, and 15 Jest/Supertest suites. | `Node.js` `Express` `MongoDB` `React 18` `JWT` `Jest` `Supertest` |
 | [**Contact Management System**](https://github.com/vikasmishra47/Contact-Management-System) | Clean Core Java OOP console application supporting contact creation, duplicate prevention, multi-field search (name/phone), and deletion. | `Core Java` `OOP` `Collections` |
 | [**Diabetes Prediction App**](https://github.com/vikasmishra47/diabetes-prediction) | Interactive ML web app predicting diabetes risk from 8 clinical features using a trained scikit-learn classifier. | `Python` `Streamlit` `scikit-learn` `NumPy` |
 
@@ -79,9 +86,17 @@ flowchart LR
 
 ---
 
-### GitHub Stats
+### Contribution Snake & GitHub Activity
 
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikasmishra47/vikasmishra47/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vikasmishra47/vikasmishra47/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/vikasmishra47/vikasmishra47/output/github-contribution-grid-snake.svg" />
+</picture>
+
+<br/><br/>
 
 <img height="170em" src="https://github-readme-stats.vercel.app/api?username=vikasmishra47&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Vikas Mishra GitHub Stats"/>
 <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikasmishra47&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
@@ -89,5 +104,12 @@ flowchart LR
 <br/>
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=vikasmishra47&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vikasmishra47&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Activity Graph"/>
+
+<!-- Animated Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=110&section=footer" width="100%" alt="Footer Wave"/>
 
 </div>
